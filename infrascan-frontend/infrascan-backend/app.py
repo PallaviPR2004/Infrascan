@@ -15,7 +15,9 @@ from database import init_db, get_db
 from ai_analyzer import analyzer
 
 app = Flask(__name__)
-CORS(app, origins=["http://localhost:5173", "http://127.0.0.1:5173"])
+raw_origins = os.environ.get("ALLOWED_ORIGINS", "*").strip()
+cors_origins = "*" if raw_origins == "*" else [o.strip() for o in raw_origins.split(",") if o.strip()]
+CORS(app, resources={r"/*": {"origins": cors_origins}})
 
 BASE_DIR = Path(__file__).parent
 UPLOAD_DIR = BASE_DIR / "uploads"
@@ -265,4 +267,5 @@ def serve_result(filename):
 
 
 if __name__ == "__main__":
-    app.run(debug=False, port=5000, use_reloader=False, threaded=True)
+    port = int(os.environ.get("PORT", 5000))
+    app.run(debug=False, host="0.0.0.0", port=port, use_reloader=False, threaded=True)

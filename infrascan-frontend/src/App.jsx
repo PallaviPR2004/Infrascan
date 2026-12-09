@@ -6,8 +6,8 @@ import LocationPicker from "./LocationPicker";
 import "./App.css";
 
 // In dev, Vite proxies /api → http://localhost:5000  (see vite.config.js)
-// Set to "http://localhost:5000" only if running the built app without Vite
-const API_BASE = "";
+// In production (e.g. Vercel), set VITE_API_BASE to your Render backend URL
+const API_BASE = (import.meta.env.VITE_API_BASE || "").replace(/\/+$/, "");
 
 /* ── Helpers ─────────────────────────────────────── */
 
