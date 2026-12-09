@@ -1,0 +1,95 @@
+
+# ==========================
+# FRONTEND - React / Node
+# ==========================
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+*.local
+
+# ==========================
+# PYTHON
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# ==========================
+# DATASETS - Large files
+# ==========================
+datasets/
+dataset/
+data/
+Data/
+*.csv
+*.xlsx
+*.xls
+*.jsonl
+*.parquet
+
+# ==========================
+# MACHINE LEARNING MODELS
+# ==========================
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.weights
+*.ckpt
+
+# ==========================
+# LOGS AND TEMPORARY FILES
+# ==========================
+*.log
+logs/
+temp/
+tmp/
+*.tmp
+
+# ==========================
+# ENVIRONMENT VARIABLES
+# ==========================
+.env
+.env.*
+!.env.example
+
+# ==========================
+# IDE FILES
+# ==========================
+.vscode/
+.idea/
+*.iml
+
+# ==========================
+# JUPYTER
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# SYSTEM FILES
+# ==========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================
+# BUILD FILES
+# ==========================
+build/
+target/
+coverage/
+.pytest_cache/
+.mypy_cache/
